@@ -6,10 +6,19 @@
 		Function,
 		Identifier,
 		Keyword,
+		ControlKeyword,
+		UserDefinedType,
+		CompoundType,
 		Number,
 		Operator,
 		Preprocessor,
-		Variable,
-		QuotedString
+		BuiltInVariable,
+		UserVariable,
+		GlobalVariable,
+		FunctionParameter,
+		MemberVariable,
+		QuotedString,
+		Macro,
+		InactiveMacro
 	};
 }
